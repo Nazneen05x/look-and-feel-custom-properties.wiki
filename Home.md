@@ -1,5 +1,7 @@
 ## Custom properties 🎨
 
+Ik heb samen met Roelie (Squad c) gekeken naar de opdrachten en gemaakt. 
+
 > Bekijk hier de code: 
 
 
