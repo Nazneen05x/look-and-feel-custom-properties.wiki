@@ -2,6 +2,14 @@
 
 Ik heb samen met Roelie (Squad C) gekeken naar de opdrachten en gemaakt. 
 
+### ROOT:
+
+Ik heb de ROOT: gebruikt om de custom properties te maken. 
+
+> Met de **:root-selector** kunt u zich richten op het "ouder"-element op het hoogste niveau in de DOM of documentstructuur. Het wordt in de CSS Selectors Level 3-specificatie gedefinieerd als een "structurele pseudo-klasse", wat betekent dat het wordt gebruikt om inhoud te stylen op basis van zijn relatie met ouder- en zusterinhoud.
+
+Code:
+
 > Bekijk hier de code: 
 
 
