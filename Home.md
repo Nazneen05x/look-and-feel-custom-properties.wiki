@@ -2,7 +2,7 @@
 
 Ik heb samen met Roelie (Squad C) gekeken naar de opdrachten en gemaakt. 
 
-### :ROOT
+### :ROOT 🕸️
 
 Ik heb de **:ROOT** gebruikt om de custom properties te maken. 
 
