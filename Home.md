@@ -18,6 +18,7 @@ Ik heb de **:ROOT** gebruikt om de custom properties te maken.
 > Bekijk hier de code: 
 
 ## @Media queries 💻
+Ik heb geprobeerd om een Media querie toe te passen op de living style guide. Het is mij niet helemaal gelukt om het responsive te maken (krijgen).
 
 > Bekijk hier de code: 
 
