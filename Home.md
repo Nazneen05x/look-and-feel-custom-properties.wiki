@@ -1,6 +1,6 @@
 ## Custom properties 🎨
 
-Ik heb samen met Roelie (Squad C) gekeken naar de opdrachten en gemaakt. 
+Ik heb samen met Roelie (Squad C) gekeken naar de opdrachten en gemaakt. We hebben in de style guide mijn menu gebruikt. Ik had al van de kleuren een custom propertie gemaakt. We hebben verder gekeken van welke elementen we nog meer een custom propertie kunnen maken. 
 
 ### :ROOT 🕸️
 
