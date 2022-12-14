@@ -15,6 +15,13 @@ Ik heb de **:ROOT** gebruikt om de custom properties te maken.
 
 ## Structuur 🗂️
 
+* **Comments:**
+- 
+* **HTML-volgorde:**
+-
+* **Spatie:**
+-
+
 > Bekijk hier de code: 
 
 ## @Media queries 💻
