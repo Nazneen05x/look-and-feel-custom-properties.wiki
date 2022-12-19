@@ -27,6 +27,6 @@ Ik heb de **:ROOT** gebruikt om de custom properties te maken.
 ## @Media queries 💻
 Ik heb geprobeerd om een Media querie toe te passen op de living style guide. Het is mij niet helemaal gelukt om het responsive te maken (krijgen).
 
-> Bekijk hier de code: 
+> Bekijk hier de code: https://github.com/Nazneen05x/look-and-feel-custom-properties/blob/main/paginas.css#L345-L364
 
 ## @container queries 📱
