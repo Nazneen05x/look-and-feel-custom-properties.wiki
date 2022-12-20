@@ -33,7 +33,7 @@ Ik heb de **:ROOT** gebruikt om de custom properties te maken.
 * **HTML-volgorde:**
 - Ik heb de CSS-files, de volgorde geven van de HTML-files. Wanneer er een probleem is of je wilt snel een element verbeteren, dan kun je het zo veranderen. Want je weet meteen waar het staat, omdat het heeft dezelfde volgorde van je HTML-files.
 * **Tussenruimte (enter):**
--
+- Ik heb de CSS-files tussenruimte gegeven van twee regels. Het ziet er veel beter uit en overzichtelijk, het geeft je ogen rust.
 
 > Bekijk hier de code: https://github.com/Nazneen05x/look-and-feel-custom-properties/blob/main/paginas.css -
 https://github.com/Nazneen05x/look-and-feel-custom-properties/blob/main/landing%20page.css
