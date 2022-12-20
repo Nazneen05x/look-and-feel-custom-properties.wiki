@@ -31,7 +31,7 @@ Ik heb de **:ROOT** gebruikt om de custom properties te maken.
 * **Comments:**
 - Ik heb comments toegevoegd om te laten weten welke onderdeel bij welke selector (element) hoort van de HTML-file. Maar ook wat het is en wat het doet.
 * **HTML-volgorde:**
-- 
+- Ik heb de CSS-files, de volgorde geven van de HTML-files. Wanneer er een probleem is of je wilt snel een element verbeteren, dan kun je het zo veranderen. Want je weet meteen waar het staat, omdat het heeft dezelfde volgorde van je HTML-files.
 * **Tussenruimte (enter):**
 -
 
