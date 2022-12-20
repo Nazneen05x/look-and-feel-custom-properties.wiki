@@ -2,6 +2,11 @@
 
 Ik heb samen met Roelie (Squad C) gekeken naar de opdrachten en gemaakt. We hebben in de style guide mijn menu gebruikt. Ik had al van de kleuren een custom propertie gemaakt. We hebben verder gekeken van welke elementen we nog meer een custom propertie kunnen maken. 
 
+**De volgende elementen hebben we een custom propertie gegeven:**
+
+* font-weight: var(--headerFontWeight); 
+* font-family: var(--Helvetica); 
+
 ### :ROOT 🕸️
 
 Ik heb de **:ROOT** gebruikt om de custom properties te maken. 
@@ -19,7 +24,7 @@ Ik heb de **:ROOT** gebruikt om de custom properties te maken.
 - 
 * **HTML-volgorde:**
 -
-* **Spatie:**
+* **Tussenruimte (enter):**
 -
 
 > Bekijk hier de code: 
