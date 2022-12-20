@@ -35,7 +35,8 @@ Ik heb de **:ROOT** gebruikt om de custom properties te maken.
 * **Tussenruimte (enter):**
 -
 
-> Bekijk hier de code: 
+> Bekijk hier de code: https://github.com/Nazneen05x/look-and-feel-custom-properties/blob/main/paginas.css -
+https://github.com/Nazneen05x/look-and-feel-custom-properties/blob/main/landing%20page.css
 
 ## @Media queries 💻
 Ik heb geprobeerd om een Media querie toe te passen op de living style guide. Het is mij niet helemaal gelukt om het responsive te maken (krijgen).
