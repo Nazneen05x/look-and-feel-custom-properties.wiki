@@ -29,9 +29,9 @@ Ik heb de **:ROOT** gebruikt om de custom properties te maken.
 ## Structuur 🗂️
 
 * **Comments:**
-- 
+- Ik heb comments toegevoegd om te laten weten welke onderdeel bij welke selector (element) hoort van de HTML-file. Maar ook wat het is en wat het doet.
 * **HTML-volgorde:**
--
+- 
 * **Tussenruimte (enter):**
 -
 
