@@ -7,6 +7,12 @@ Ik heb samen met Roelie (Squad C) gekeken naar de opdrachten en gemaakt. We hebb
 * font-weight: var(--headerFontWeight); 
 * font-family: var(--Helvetica); 
 
+### CSS files:
+
+**paginas.css:**  heb ik samen met Roelie gedaan.
+
+**landing page.css:** heb ik zelf gedaan.
+
 ### :ROOT 🕸️
 
 Ik heb de **:ROOT** gebruikt om de custom properties te maken. 
@@ -15,7 +21,9 @@ Ik heb de **:ROOT** gebruikt om de custom properties te maken.
 
 ### CODE 🌐
 
-> Bekijk hier de code: 
+* > Bekijk hier de code (pagina's): https://github.com/Nazneen05x/look-and-feel-custom-properties/blob/main/paginas.css
+
+* > Bekijk hier de code (landing page): https://github.com/Nazneen05x/look-and-feel-custom-properties/blob/main/landing%20page.css
 
 
 ## Structuur 🗂️
