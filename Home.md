@@ -30,3 +30,27 @@ Ik heb geprobeerd om een Media querie toe te passen op de living style guide. He
 > Bekijk hier de code: https://github.com/Nazneen05x/look-and-feel-custom-properties/blob/main/paginas.css#L345-L364
 
 ## @container queries 📱
+
+Ik heb samen met Ralph geëxperimenteerd met container queries. We hebben een Mondriaan gemaakt, wanneer je met de browser speelt veranderd de grootte van de vierkantjes (container).
+
+> Bekijk hier de Mondriaan: https://ralphkocken.github.io/container-query-practice/
+
+**Als ik het goed heb begrepen:**
+
+Het verschil tussen media query en container query, is dat je bij de container query de responsieve toepast op een container (HTML-element), en bij de Media query op het beeldscherm (breedte van je scherm). 
+
+
+![image](https://user-images.githubusercontent.com/112861261/208667123-40ae255f-92e0-4e65-a78f-aac8a215482d.png)
+
+![image](https://user-images.githubusercontent.com/112861261/208667634-33681a97-4a6c-420f-9232-2149934472e1.png)
+
+![image](https://user-images.githubusercontent.com/112861261/208668554-df3dde00-f364-4379-85ec-327daf4ddc8d.png)
+
+![image](https://user-images.githubusercontent.com/112861261/208668900-a9ece9ee-e893-4cdc-a972-b28e3b5ec21c.png)
+
+![image](https://user-images.githubusercontent.com/112861261/208668931-0c38f5cd-82c8-45f4-8ee9-59da5e43f1cd.png)
+
+![image](https://user-images.githubusercontent.com/112861261/208668984-b78ca20c-bc8f-423a-aa2e-2e81bb881a46.png)
+
+
+
